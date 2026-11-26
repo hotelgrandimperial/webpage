@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel Grand Imperial &amp; Restaurant | Purnia, Bihar</title>
+    <meta name="description"
+        content="Hotel Grand Imperial &amp; Restaurant on NH 31, Purnia. AC rooms and suites, pool, free breakfast, 24-hour room service. Order food on WhatsApp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --green: #0f2a26;
+            --green2: #16403a;
+            --gold: #c4a15f;
+            --gold-d: #9c7c3c;
+            --paper: #fbfaf7;
+            --mist: #f0eee8;
+            --ink: #1c2a27;
+            --mute: #5e6a66;
+            --line: #ddd8cc;
+            --wa: #1f9d55;
+            --hd: 'Cormorant Garamond', 'Times New Roman', serif;
+            --bd: 'Jost', 'Segoe UI', Arial, sans-serif
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px
+        }
+
+        body {
+            font: 300 17px/1.75 var(--bd);
+            color: var(--ink);
+            background: var(--paper)
+        }
+
+        img {
+            max-width: 100%;
+            display: block
+        }
+
+        a {
+            color: inherit
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px
+        }
+
+        .wrap {
+            width: min(1160px, 90%);
+            margin: auto
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: var(--hd);
+            font-weight: 500;
+            line-height: 1.1;
+            letter-spacing: .005em
+        }
+
+        h2 {
+            font-size: clamp(2.2rem, 4.5vw, 3.3rem);
+            margin-bottom: 18px
+        }
+
+        section {
+            padding: 110px 0
+        }
+
+        .lead {
+            max-width: 56ch;
+            color: var(--mute)
+        }
+
+        .rule {
+            width: 56px;
+            height: 1px;
+            background: var(--gold);
+            margin: 0 0 26px
+        }
+
+        /* nav */
+        header {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 30;
+            transition: background .3s, box-shadow .3s
+        }
+
+        header.solid {
+            background: rgba(15, 42, 38, .97);
+            box-shadow: 0 1px 0 rgba(196, 161, 95, .35)
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 78px;
+            color: #fff
+        }
+
+        .brand {
+            font: 500 1.5rem var(--hd);
+            text-decoration: none;
+            letter-spacing: .04em
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 34px;
+            list-style: none;
+            padding: 0
+        }
+
+        .nav ul a {
+            text-decoration: none;
+            font-size: .92rem;
+            font-weight: 400;
+            letter-spacing: .06em;
+            opacity: .92
+        }
+
+        .nav ul a:hover {
+            color: var(--gold)
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            font: 500 .92rem var(--bd);
+            letter-spacing: .08em;
+            text-decoration: none;
+            border: 1px solid var(--gold);
+            background: var(--gold);
+            color: var(--green);
+            cursor: pointer;
+            transition: background .2s, color .2s
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--gold)
+        }
+
+        .btn.ghost {
+            background: transparent;
+            color: #fff;
+            border-color: rgba(255, 255, 255, .6)
+        }
+
+        .btn.ghost:hover {
+            border-color: var(--gold);
+            color: var(--gold)
+        }
+
+        .btn.sm {
+            padding: 10px 20px
+        }
+
+        .btn.wa {
+            background: var(--green);
+            border-color: var(--green);
+            color: #fff
+        }
+
+        .btn.wa:hover {
+            background: var(--wa);
+            border-color: var(--wa);
+            color: #fff
+        }
+
+        /* hero */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            background: var(--green) url("https://www.image2url.com/r2/default/images/1795690509398-87ef98b6-05e0-461e-bccc-07072a29b2ba.jpg") center/cover;
+            padding: 0
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(100deg, rgba(9, 28, 25, .9) 0%, rgba(9, 28, 25, .62) 48%, rgba(9, 28, 25, .25) 100%)
+        }
+
+        .hero .wrap {
+            position: relative;
+            padding: 140px 0 150px
+        }
+
+        .hero small {
+            display: block;
+            font-size: .95rem;
+            letter-spacing: .16em;
+            color: var(--gold);
+            margin-bottom: 22px
+        }
+
+        .hero h1 {
+            font-size: clamp(3.1rem, 8vw, 6.4rem);
+            font-weight: 400;
+            max-width: 12ch
+        }
+
+        .hero h1 span {
+            display: block;
+            font-size: .42em;
+            font-style: italic;
+            color: #e6dcc5;
+            margin-top: 14px
+        }
+
+        .hero p {
+            max-width: 46ch;
+            margin: 28px 0 38px;
+            font-size: 1.12rem;
+            color: #dfe6e3
+        }
+
+        .hero .row {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap
+        }
+
+        /* facts */
+        .facts {
+            padding: 0;
+            margin-top: -70px;
+            position: relative;
+            z-index: 2
+        }
+
+        .facts .wrap {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: var(--green);
+            color: #fff;
+            border-top: 2px solid var(--gold)
+        }
+
+        .fact {
+            padding: 30px 28px;
+            border-left: 1px solid rgba(255, 255, 255, .12)
+        }
+
+        .fact:first-child {
+            border-left: 0
+        }
+
+        .fact b {
+            display: block;
+            font: 500 1.7rem var(--hd);
+            color: var(--gold)
+        }
+
+        .fact span {
+            font-size: .9rem;
+            color: #c9d3d0
+        }
+
+        /* about */
+        .about .wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 90px;
+            align-items: center
+        }
+
+        .frame {
+            position: relative;
+            margin: 0 0 22px 22px
+        }
+
+        .frame::before {
+            content: "";
+            position: absolute;
+            inset: -22px 22px 22px -22px;
+            border: 1px solid var(--gold)
+        }
+
+        .frame img {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+            background: var(--mist)
+        }
+
+        .about p+p {
+            margin-top: 16px
+        }
+
+        .near {
+            list-style: none;
+            padding: 0;
+            margin-top: 32px
+        }
+
+        .near li {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 13px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .near li:first-child {
+            border-top: 1px solid var(--line)
+        }
+
+        .near span {
+            color: var(--mute)
+        }
+
+        /* gallery */
+        .gallery {
+            background: var(--green);
+            color: #fff
+        }
+
+        .gallery .lead {
+            color: #b9c6c2
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            grid-template-rows: 290px 290px;
+            gap: 16px;
+            margin-top: 46px
+        }
+
+        .grid button {
+            border: 0;
+            padding: 0;
+            overflow: hidden;
+            cursor: zoom-in;
+            background: var(--green2)
+        }
+
+        .grid button:first-child {
+            grid-row: span 2
+        }
+
+        .grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .6s
+        }
+
+        .grid button:hover img {
+            transform: scale(1.04)
+        }
+
+        .lb {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            background: rgba(6, 18, 16, .94);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 4vw;
+            cursor: zoom-out
+        }
+
+        .lb.on {
+            display: flex
+        }
+
+        .lb img {
+            max-height: 90vh;
+            max-width: 100%;
+            object-fit: contain
+        }
+
+        /* amenities */
+        .am {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0 60px;
+            margin-top: 52px
+        }
+
+        .am div {
+            padding: 26px 0;
+            border-top: 1px solid var(--line)
+        }
+
+        .am h3 {
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+            color: var(--green)
+        }
+
+        .am p {
+            font-size: .97rem;
+            color: var(--mute)
+        }
+
+        /* order */
+        .order {
+            background: var(--mist)
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 70px;
+            margin: 44px 0 40px
+        }
+
+        .menu h3 {
+            grid-column: 1/-1;
+            font-size: 1.9rem;
+            margin: 30px 0 6px;
+            color: var(--green)
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .qty {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: none
+        }
+
+        .qty button {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--gold-d);
+            background: transparent;
+            font-size: 1.2rem;
+            line-height: 1;
+            cursor: pointer;
+            color: var(--green)
+        }
+
+        .qty button:hover {
+            background: var(--green);
+            border-color: var(--green);
+            color: #fff
+        }
+
+        .qty output {
+            min-width: 20px;
+            text-align: center;
+            font-weight: 500
+        }
+
+        .form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            background: #fff;
+            padding: 40px;
+            border-top: 2px solid var(--gold)
+        }
+
+        .form label {
+            display: block;
+            font-weight: 500;
+            font-size: .9rem;
+            letter-spacing: .03em;
+            margin-bottom: 6px
+        }
+
+        .form input,
+        .form select,
+        .form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            font: inherit;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink)
+        }
+
+        .form input:focus,
+        .form select:focus,
+        .form textarea:focus {
+            border-color: var(--gold-d);
+            outline: 0
+        }
+
+        .form .full {
+            grid-column: 1/-1
+        }
+
+        .sum {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap
+        }
+
+        .sum p {
+            font: 500 1.35rem var(--hd)
+        }
+
+        /* contact */
+        .contact .wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 90px;
+            align-items: center
+        }
+
+        .contact address {
+            font-style: normal;
+            margin: 6px 0 30px;
+            font-size: 1.1rem
+        }
+
+        .contact .row {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap
+        }
+
+        .contact .btn.ghost {
+            color: var(--green);
+            border-color: var(--green)
+        }
+
+        .contact .btn.ghost:hover {
+            background: var(--green);
+            color: var(--gold)
+        }
+
+        .times {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: var(--green);
+            color: #c9d3d0;
+            border-top: 2px solid var(--gold)
+        }
+
+        .times div {
+            padding: 44px 30px;
+            text-align: center
+        }
+
+        .times div+div {
+            border-left: 1px solid rgba(255, 255, 255, .12)
+        }
+
+        .times b {
+            display: block;
+            font: 500 2.5rem var(--hd);
+            color: var(--gold)
+        }
+
+        footer {
+            background: #091c19;
+            color: #97a7a3;
+            padding: 34px 0;
+            font-size: .9rem
+        }
+
+        footer .wrap {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 40;
+            padding: 13px 22px;
+            background: var(--gold);
+            color: #fff;
+            font-weight: 500;
+            letter-spacing: .04em;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, .28)
+        }
+
+        @media(max-width:900px) {
+            .nav ul {
+                display: none
+            }
+
+            section {
+                padding: 72px 0
+            }
+
+            .hero .wrap {
+                padding: 120px 0 120px
+            }
+
+            .facts .wrap {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .fact {
+                padding: 22px 18px
+            }
+
+            .fact:nth-child(3) {
+                border-left: 0
+            }
+
+            .fact:nth-child(n+3) {
+                border-top: 1px solid rgba(255, 255, 255, .12)
+            }
+
+            .about .wrap,
+            .contact .wrap {
+                grid-template-columns: 1fr;
+                gap: 56px
+            }
+
+            .grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 220px 220px
+            }
+
+            .grid button:first-child {
+                grid-column: 1/-1;
+                grid-row: auto
+            }
+
+            .am {
+                grid-template-columns: 1fr 1fr;
+                gap: 0 36px
+            }
+
+            .menu,
+            .form {
+                grid-template-columns: 1fr
+            }
+
+            .form {
+                padding: 26px
+            }
+        }
+
+        @media(max-width:540px) {
+
+            .am,
+            .times {
+                grid-template-columns: 1fr
+            }
+
+            .times div+div {
+                border-left: 0;
+                border-top: 1px solid rgba(255, 255, 255, .12)
+            }
+
+            .nav .btn {
+                display: none
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+
+            * {
+                transition: none !important
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="hdr">
+        <div class="wrap nav">
+            <a class="brand" href="#top">Hotel Grand Imperial</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#order">Dining</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a class="btn sm" href="#order">Book Now</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <div class="hero">
+            <div class="wrap">
+                <small>NATIONAL HIGHWAY 31, PURNIA</small>
+                <h1>Hotel Grand Imperial<span>&amp; Restaurant</span></h1>
+                <p>Air-conditioned rooms and suites, a pool, and a restaurant with room service around the clock.</p>
+                <div class="row">
+                    <a class="btn"
+                        href="https://wa.me/917360080266?text=Hello%20Hotel%20Grand%20Imperial%2C%20I%20would%20like%20to%20book%20a%20room.%20Please%20share%20availability%20and%20rates."
+                        target="_blank" rel="noopener">Book a room</a>
+                    <a class="btn ghost" href="#order">Order food</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="facts" aria-label="Key details">
+            <div class="wrap">
+                <div class="fact"><b>2:00 PM</b><span>Check-in</span></div>
+                <div class="fact"><b>11:00 AM</b><span>Check-out</span></div>
+                <div class="fact"><b>24 hours</b><span>Front desk and room service</span></div>
+                <div class="fact"><b>Complimentary</b><span>Breakfast, Wi-Fi and parking</span></div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="wrap">
+                <div class="frame"><img
+                        src="https://www.image2url.com/r2/default/images/1795690615179-a27955a0-d063-4426-904b-4f6ffa792990.jpg"
+                        alt="Hotel Grand Imperial" loading="lazy"></div>
+                <div>
+                    <div class="rule"></div>
+                    <h2>A comfortable stay in the heart of Purnia</h2>
+                    <p class="lead">Just off a commercial road, Hotel Grand Imperial is a short walk from Panchmukhi
+                        Temple and 5 km from Purnea Junction. Rooms are simple and clean, with air conditioning, Wi-Fi,
+                        a TV and a kettle. Suites add a separate living area.</p>
+                    <p class="lead">Our casual restaurant, indoor and open-air event spaces, and a welcome for children
+                        make it a good base for business trips, family visits and celebrations.</p>
+                    <ul class="near">
+                        <li>Panchmukhi Temple <span>9-minute walk</span></li>
+                        <li>Purnea Junction railway station <span>5 km</span></li>
+                        <li>Events <span>Indoor and open-air</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="wrap">
+                <div class="rule"></div>
+                <h2>Gallery</h2>
+                <p class="lead">Select a photo to view it full size.</p>
+                <div class="grid">
+                    <button type="button" aria-label="View photo 1"><img
+                            src="https://www.image2url.com/r2/default/images/1795690615179-a27955a0-d063-4426-904b-4f6ffa792990.jpg"
+                            alt="Hotel Grand Imperial photo 1" loading="lazy"></button>
+                    <button type="button" aria-label="View photo 2"><img
+                            src="https://www.image2url.com/r2/default/images/1795690361605-99654be0-ee64-439d-ac3a-015945bc4ada.jpg"
+                            alt="Hotel Grand Imperial photo 2" loading="lazy"></button>
+                    <button type="button" aria-label="View photo 3"><img
+                            src="https://www.image2url.com/r2/default/images/1795690432981-043c4e82-7947-4a0c-aca8-67d253ba99f5.jpg"
+                            alt="Hotel Grand Imperial photo 3" loading="lazy"></button>
+                </div>
+            </div>
+        </section>
+        <div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><img alt=""></div>
+
+        <section id="amenities">
+            <div class="wrap">
+                <div class="rule"></div>
+                <h2>Amenities</h2>
+                <p class="lead">Everything included with your stay.</p>
+                <div class="am">
+                    <div>
+                        <h3>Swimming pool</h3>
+                        <p>An outdoor pool for guests.</p>
+                    </div>
+                    <div>
+                        <h3>Complimentary breakfast</h3>
+                        <p>Included with your room.</p>
+                    </div>
+                    <div>
+                        <h3>Wi-Fi</h3>
+                        <p>Available throughout the hotel.</p>
+                    </div>
+                    <div>
+                        <h3>Parking</h3>
+                        <p>On-site parking for guests.</p>
+                    </div>
+                    <div>
+                        <h3>Restaurant and room service</h3>
+                        <p>A casual restaurant, with room service 24 hours a day.</p>
+                    </div>
+                    <div>
+                        <h3>24-hour front desk</h3>
+                        <p>Someone is always at the desk.</p>
+                    </div>
+                    <div>
+                        <h3>Laundry</h3>
+                        <p>Full-service laundry.</p>
+                    </div>
+                    <div>
+                        <h3>Local shuttle</h3>
+                        <p>Shuttle service for getting around town.</p>
+                    </div>
+                    <div>
+                        <h3>Family friendly</h3>
+                        <p>Welcoming to children, with space for events.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order" id="order">
+            <div class="wrap">
+                <div class="rule"></div>
+                <h2>Dining and WhatsApp orders</h2>
+                <p class="lead">Choose your dishes and send the order. It opens in WhatsApp, and our team confirms the
+                    price and timing.</p>
+                <div class="menu" id="menu"></div>
+                <form class="form" id="orderForm" novalidate>
+                    <div><label for="name">Your name</label><input id="name" autocomplete="name" required></div>
+                    <div><label for="phone">Phone number</label><input id="phone" type="tel" autocomplete="tel"
+                            required></div>
+                    <div><label for="type">Order type</label>
+                        <select id="type">
+                            <option>Room delivery</option>
+                            <option>Dine in</option>
+                            <option>Takeaway</option>
+                            <option>Home delivery</option>
+                        </select>
+                    </div>
+                    <div><label for="room">Room number or address</label><input id="room"></div>
+                    <div class="full"><label for="note">Anything else (optional)</label><textarea id="note" rows="2"
+                            placeholder="Spice level, extra items not listed, allergies"></textarea></div>
+                    <div class="full sum">
+                        <p id="count">No items selected</p>
+                        <button type="submit" class="btn wa">Book Now</button>
+                    </div>
+                    <p class="full" id="err" role="alert" style="color:#b3261e;font-size:.95rem"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <div>
+                    <div class="rule"></div>
+                    <h2>Find us</h2>
+                    <address>Hotel Grand Imperial &amp; Restaurant<br>Ford Company Chowk, National Highway 31<br>Purnia,
+                        Bihar 854301</address>
+                    <div class="row">
+                        <a class="btn" href="tel:+917360080266">Call 073600 80266</a>
+                        <a class="btn ghost"
+                            href="https://www.google.com/maps/search/?api=1&query=Hotel+Grand+Imperial+Ford+Company+Chowk+NH+31+Purnia+Bihar"
+                            target="_blank" rel="noopener">Get directions</a>
+                    </div>
+                </div>
+                <div class="times">
+                    <div><b>2:00 PM</b>Check-in</div>
+                    <div><b>11:00 AM</b>Check-out</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; <span id="yr">2026</span> Hotel Grand Imperial &amp; Restaurant, Purnia</span>
+            <span>Ford Company Chowk, NH 31, Purnia 854301</span>
+        </div>
+    </footer>
+
+    <a class="float" href="#order" aria-label="Book a table">Book Now</a>
+
+    <script>
+        // ---- Edit this list to match your real menu. Add prices like: ["Paneer Butter Masala", "₹220"] ----
+        var WA_NUMBER = "917360080266";
+        var MENU = {
+            "Starters": ["Paneer Tikka", "Chicken Tikka", "Veg Manchurian", "Chilli Chicken"],
+            "Main course": ["Paneer Butter Masala", "Dal Fry", "Chicken Curry", "Mutton Curry"],
+            "Rice and breads": ["Veg Biryani", "Chicken Biryani", "Butter Naan", "Tandoori Roti"],
+            "Chinese and snacks": ["Veg Fried Rice", "Chicken Hakka Noodles", "French Fries", "Masala Tea"]
+        };
+        var cart = {};
+        var menuEl = document.getElementById("menu");
+        Object.keys(MENU).forEach(function (cat) {
+            var h = document.createElement("h3"); h.textContent = cat; menuEl.appendChild(h);
+            MENU[cat].forEach(function (it) {
+                var name = Array.isArray(it) ? it[0] : it, price = Array.isArray(it) ? it[1] : "";
+                var row = document.createElement("div"); row.className = "item";
+                var label = document.createElement("span"); label.textContent = name + (price ? "  " + price : "");
+                var q = document.createElement("div"); q.className = "qty";
+                var minus = document.createElement("button"); minus.type = "button"; minus.textContent = "\u2212"; minus.setAttribute("aria-label", "Remove one " + name);
+                var out = document.createElement("output"); out.textContent = "0";
+                var plus = document.createElement("button"); plus.type = "button"; plus.textContent = "+"; plus.setAttribute("aria-label", "Add one " + name);
+                function set(n) { n = Math.max(0, n); if (n) { cart[name] = { n: n, price: price }; } else { delete cart[name]; } out.textContent = n; refresh(); }
+                minus.onclick = function () { set((cart[name] || { n: 0 }).n - 1); };
+                plus.onclick = function () { set((cart[name] || { n: 0 }).n + 1); };
+                q.append(minus, out, plus); row.append(label, q); menuEl.appendChild(row);
+            });
+        });
+        function refresh() {
+            var n = 0; Object.keys(cart).forEach(function (k) { n += cart[k].n; });
+            document.getElementById("count").textContent = n ? n + (n === 1 ? " item selected" : " items selected") : "No items selected";
+        }
+        document.getElementById("orderForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var name = document.getElementById("name").value.trim();
+            var phone = document.getElementById("phone").value.trim();
+            var type = document.getElementById("type").value;
+            var room = document.getElementById("room").value.trim();
+            var note = document.getElementById("note").value.trim();
+            var err = document.getElementById("err");
+            var keys = Object.keys(cart);
+            if (!keys.length) { err.textContent = "Choose at least one item before sending."; return; }
+            if (!name || !phone) { err.textContent = "Enter your name and phone number."; return; }
+            err.textContent = "";
+            var lines = ["*New order: Hotel Grand Imperial*", "", "*Items*"];
+            keys.forEach(function (k) { lines.push(cart[k].n + " x " + k + (cart[k].price ? " (" + cart[k].price + ")" : "")); });
+            lines.push("", "*Name:* " + name, "*Phone:* " + phone, "*Order type:* " + type);
+            if (room) lines.push("*Room / address:* " + room);
+            if (note) lines.push("*Note:* " + note);
+            window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+        });
+        // header turns solid after the hero
+        var hdr = document.getElementById("hdr");
+        function onScroll() { hdr.classList.toggle("solid", window.scrollY > 60); }
+        onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+        // gallery lightbox
+        var lb = document.getElementById("lb"), lbImg = lb.querySelector("img");
+        document.querySelectorAll(".grid button").forEach(function (b) {
+            b.addEventListener("click", function () { var i = b.querySelector("img"); lbImg.src = i.src; lbImg.alt = i.alt; lb.classList.add("on"); });
+        });
+        lb.addEventListener("click", function () { lb.classList.remove("on"); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") lb.classList.remove("on"); });
+        document.getElementById("yr").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
